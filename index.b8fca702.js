@@ -633,7 +633,7 @@ function handleMove(moveFn) {
     if (prevState !== newState) updateUI();
 }
 startButton.addEventListener("click", ()=>{
-    if (game.getStatus() === "playing") {
+    if (game.getStatus() !== "idle") {
         game.restart();
         startButton.classList.remove("restart");
         startButton.classList.add("start");
